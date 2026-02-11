@@ -1,0 +1,6 @@
+a=float(input("enter first number:"))
+b=float(inpt("enter second number:"))
+
+result = a+b
+print("addition=",result)
+
